@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickBite – Staff</title><link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="toasts"></div>
+<header class="topbar"><div class="logo">Quick<b>Bite</b> <small class="muted">Kitchen</small></div>
+  <div class="right"><span id="who" class="muted"></span><button class="btn ghost" onclick="logout()">Log out</button></div></header>
+<main class="staff-main">
+  <div class="stats"><div class="stat"><b id="sNew">0</b>New</div><div class="stat"><b id="sPrep">0</b>Preparing</div><div class="stat"><b id="sReady">0</b>Ready</div></div>
+  <h2>Incoming orders <span class="badge ok">Live</span></h2>
+  <div class="chips">
+    <button class="chip active" data-f="active" onclick="setFilter('active')">Active</button>
+    <button class="chip" data-f="completed" onclick="setFilter('completed')">Completed</button>
+    <button class="chip" data-f="cancelled" onclick="setFilter('cancelled')">Cancelled</button></div>
+  <div id="orders" class="orders-grid"></div>
+
+  <h2>Menu &amp; availability</h2>
+  <form id="addForm" class="add-form">
+    <input id="nName" placeholder="Item name" required>
+    <input id="nCat" placeholder="Category" required>
+    <input id="nPrice" type="number" min="0" step="1" placeholder="Price ₹" required>
+    <input id="nEmoji" placeholder="Emoji" maxlength="4" value="🍽️">
+    <button class="btn primary">Add item</button></form>
+  <div id="menuList" class="menu-list"></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/staff.js"></script>
+</body></html>

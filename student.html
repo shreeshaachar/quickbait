@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickBite – Order</title><link rel="stylesheet" href="css/style.css">
+</head><body>
+<div id="toasts"></div>
+<header class="topbar">
+  <div class="logo">Quick<b>Bite</b></div>
+  <div class="right"><span id="who" class="muted"></span>
+    <button class="btn ghost cart-toggle" onclick="document.body.classList.toggle('cart-open')">🛒 <span id="cartCount">0</span></button>
+    <button class="btn ghost" onclick="logout()">Log out</button></div>
+</header>
+<div class="layout">
+  <main>
+    <h2>Menu</h2>
+    <div id="cats" class="chips"></div>
+    <div id="menu" class="grid"></div>
+    <h2>My orders</h2>
+    <div id="myOrders" class="orders-list"></div>
+  </main>
+  <aside class="cart">
+    <button class="close-cart btn ghost" onclick="document.body.classList.remove('cart-open')">Close</button>
+    <h2>Your order</h2>
+    <div id="cartItems"></div>
+    <h3>Pickup time</h3>
+    <p class="muted small">Each 5-minute slot takes up to 15 orders.</p>
+    <div id="slots" class="slots"></div>
+    <div class="total"><span>Total</span><b id="total">₹0</b></div>
+    <button id="payBtn" class="btn primary block" onclick="pay()">Pay now</button>
+    <p class="muted small center">Demo payment only. No real money is charged.</p>
+  </aside>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/student.js"></script>
+</body></html>

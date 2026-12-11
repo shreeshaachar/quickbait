@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickBite – Skip the canteen queue</title>
+<link rel="stylesheet" href="css/style.css">
+</head><body class="auth-page">
+<div id="toasts"></div>
+<main class="auth-wrap">
+  <section class="auth-hero">
+    <div class="logo">Quick<b>Bite</b></div>
+    <h1>Order now.<br>Walk in, pick up, eat.</h1>
+    <p>Choose your food, grab a 5-minute pickup slot and pay in seconds. Your order is on the kitchen screen before you leave class.</p>
+    <div class="hero-food">🍛 🥪 🍟 ☕ 🍩</div>
+  </section>
+  <section class="auth-card">
+    <div class="tabs">
+      <button id="tabStudent" class="active" onclick="setRole('student')">Student</button>
+      <button id="tabStaff" onclick="setRole('staff')">Canteen staff</button>
+    </div>
+    <form id="authForm">
+      <h2 id="formTitle">Welcome back</h2>
+      <label id="nameRow" hidden>Full name<input id="fullName" placeholder="e.g. Asha Rao"></label>
+      <label>Email<input id="email" type="email" required placeholder="you@college.edu"></label>
+      <label>Password<input id="password" type="password" required minlength="6" placeholder="At least 6 characters"></label>
+      <button class="btn primary block" id="submitBtn" type="submit">Log in</button>
+      <p class="muted center" id="switchRow">New here? <a href="#" onclick="toggleMode();return false">Create a student account</a></p>
+    </form>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script><script src="js/common.js"></script><script src="js/auth.js"></script>
+</body></html>
